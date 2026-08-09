@@ -1,5 +1,5 @@
 module.exports = {
   publicPath: process.env.NODE_ENV === 'production'
-    ? '/lab10-12/'
+    ? '/FIT5032_2025_Huaqing-Chen_36667234/'
     : '/'
 }
